@@ -90,37 +90,37 @@ export const industries = [
     title: "Doctors & Medical Professionals",
     description:
       "Explore digital tools for consultations, patient management, scheduling, and the everyday work of medical professionals.",
-    icon: "hospital",
+    icon: "stethoscope",
   },
   {
     title: "Patients & Digital Health Users",
     description:
       "Consider patient-facing platforms, online appointments, virtual consultations, and digital experiences that support access to care.",
-    icon: "pin",
+    icon: "people",
   },
   {
     title: "Clinics & Medical Practices",
     description:
       "Discuss appointment, patient, provider, and practice-management software shaped around clinic workflows.",
-    icon: "flask",
+    icon: "clinic",
   },
   {
     title: "Hospitals & Healthcare Organizations",
     description:
       "Explore healthcare platforms, reporting, system integration, and digital transformation based on organizational needs.",
-    icon: "pulse",
+    icon: "hospital",
   },
   {
     title: "Telehealth Organizations",
     description:
       "Scope virtual-care platforms, remote engagement, appointment workflows, and coordination with existing systems.",
-    icon: "people",
+    icon: "video",
   },
   {
     title: "Healthcare Startups & Businesses",
     description:
       "Consider product development, custom software, integrations, and technology partnerships for healthcare businesses.",
-    icon: "school",
+    icon: "code",
   },
 ] as const;
 

@@ -53,7 +53,7 @@ export default function ResourcesContent() {
                     }}
                     fallback={
                       <div className="w-full h-full flex items-center justify-center">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.4">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.7">
                           <path d={article.icon} />
                           {article.category === "Data & Security" && (
                             <path d="m9 12 2 2 4-4" />

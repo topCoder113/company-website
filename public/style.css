@@ -54,7 +54,7 @@ html[data-theme="dark"] .admin-filter-btn[aria-pressed="true"]{
   color:var(--navy-darker);
   border-color:var(--lime);
 }
-html[data-theme="dark"] [data-switch-trigger].is-active{
+html[data-theme="dark"] [data-switcher] button.is-active{
   background:var(--surface-hover);
   border-color:var(--lime);
 }
@@ -72,6 +72,12 @@ html[data-theme="dark"] #theme-toggle::after{ transform:translateX(1.25rem); bac
 
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
+svg[stroke]{stroke-linecap:round;stroke-linejoin:round;}
+a svg, button svg{transition:transform .2s cubic-bezier(.2,.7,.2,1);}
+@media (hover:hover){
+  a:hover svg, button:hover svg{transform:translateY(-1px) scale(1.04);}
+}
+a:active svg, button:active svg{transform:scale(.96);}
 body{
   background:var(--paper);
   color:var(--navy);
@@ -118,55 +124,22 @@ body{
 
 /* ---- Scroll reveal ---- */
 .reveal{
-  opacity:0; transform:translateY(22px) scale(.985);
-  transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1);
+  opacity:0; transform:translateY(14px);
+  transition:opacity .55s cubic-bezier(.2,.7,.2,1), transform .55s cubic-bezier(.2,.7,.2,1);
 }
-.reveal.is-visible{ opacity:1; transform:translateY(0) scale(1); }
-@media (prefers-reduced-motion: reduce){
-  .reveal{ transition:none; transform:none; opacity:1; }
-}
-
-/* ---- Text-specific reveal: headings/eyebrows blur into focus, site-wide ---- */
-.reveal h1, .reveal h2, .reveal h3, .reveal > p.font-mono{
-  filter:blur(6px);
-  transition: filter .8s cubic-bezier(.2,.7,.2,1);
-}
-.reveal.is-visible h1, .reveal.is-visible h2, .reveal.is-visible h3, .reveal.is-visible > p.font-mono{
-  filter:blur(0);
-}
-@media (prefers-reduced-motion: reduce){
-  .reveal h1, .reveal h2, .reveal h3, .reveal > p.font-mono{ filter:none; transition:none; }
-}
-
-/* ============================================================
-   FIX: Override blur for Mission & Vision headings
-   ============================================================ */
-#about-mission-heading,
-.reveal h2.mission-vision-heading,
-.no-blur-heading {
-  filter: blur(0) !important;
-}
-
-/* Alternatively, you can target headings inside the Mission section */
-#about-mission-heading,
-.about-mission-section h2 {
-  filter: blur(0) !important;
-}
+.reveal.is-visible{ opacity:1; transform:translateY(0); }
 
 /* ---- Animated word-by-word heading reveal ---- */
 .animate-words .word{
-  display:inline-block; opacity:0; transform:translateY(100%) rotate(2deg);
-  transition: opacity .6s cubic-bezier(.2,.7,.2,1), transform .6s cubic-bezier(.2,.7,.2,1);
+  display:inline-block; opacity:0; transform:translateY(35%);
+  transition:opacity .45s cubic-bezier(.2,.7,.2,1), transform .45s cubic-bezier(.2,.7,.2,1);
 }
-.animate-words.is-visible .word{ opacity:1; transform:translateY(0) rotate(0); }
-@media (prefers-reduced-motion: reduce){
-  .animate-words .word{ opacity:1; transform:none; transition:none; }
-}
+.animate-words.is-visible .word{ opacity:1; transform:translateY(0); }
 
 .hairline{ border-color:#1D304E1a; }
 
-.card-hover{ transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-.card-hover:hover{ transform:translateY(-4px); box-shadow: 0 18px 40px -20px rgba(29,48,78,0.35); border-color:var(--lime); }
+.card-hover{ transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.card-hover:hover{ transform:translateY(-3px); box-shadow:0 18px 40px -20px rgba(29,48,78,0.35); border-color:var(--lime); }
 
 ::selection{ background:var(--lime); color:var(--navy); }
 
@@ -232,23 +205,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 #mobile-nav.hidden{ display:none; }
 
 /* ---- Hover / focus switcher (specializations, flagship products) ---- */
-[data-switch-trigger]{
+[data-switcher] button{
   cursor:pointer;
-  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease;
+  transition:background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
-[data-switch-trigger].is-active{
+[data-switcher] button.is-active{
   background:var(--navy);
   border-color:var(--navy);
   box-shadow: 0 12px 28px -16px rgba(29,48,78,0.45);
 }
-[data-switch-trigger].is-active .switch-title{ color:#fff; }
-[data-switch-trigger].is-active .switch-sub{ color:#ffffffb3; }
-[data-switch-trigger].is-active .switch-icon{ background:var(--lime); }
-[data-switch-trigger] .switch-icon{ background:var(--paper); transition:background .2s ease; }
-
-[data-switch-panel]{ display:none; }
-[data-switch-panel].is-active{ display:block; animation: fadein .35s ease; }
-@keyframes fadein{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:translateY(0); } }
+[data-switcher] button.is-active .switch-title{ color:#fff !important; }
+[data-switcher] button.is-active .switch-sub{ color:#ffffffb3 !important; }
+[data-switcher] button.is-active .switch-icon{ background:var(--lime); }
+[data-switcher] .switch-icon{ background:var(--paper); transition:background .2s ease, transform .2s ease; }
+#site-header nav a{ transition:color .2s ease, opacity .2s ease; }
 
 /* ---- Quote badge / pill ---- */
 .pill{
@@ -372,12 +342,12 @@ html[data-theme="dark"] .pill{
 .hero-photo-stack .stack-item{ position:absolute; }
 .stack-item{
   border-radius:1.25rem; overflow:hidden; box-shadow:0 20px 45px -18px rgba(29,48,78,0.4);
-  animation:float-soft 6s ease-in-out infinite;
+  animation:float-soft 8s ease-in-out infinite;
 }
 .stack-item.d2{ animation-delay:.4s; }
 .stack-item.d3{ animation-delay:.8s; }
 .stack-item.d4{ animation-delay:1.2s; }
-@keyframes float-soft{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-10px); } }
+@keyframes float-soft{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-6px); } }
 @media (prefers-reduced-motion: reduce){ .stack-item{ animation:none; } }
 
 /* ---- Contact page form tabs ---- */
@@ -386,3 +356,25 @@ html[data-theme="dark"] .pill{
 
 /* ---- Chart card ---- */
 .chart-card canvas{ max-width:100%; }
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto !important;}
+  *, *::before, *::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    scroll-behavior:auto !important;
+    transition-duration:.01ms !important;
+  }
+  .reveal{opacity:1;transform:none;}
+  .animate-words .word{opacity:1;transform:none;}
+  .stack-item{animation:none;transform:none;}
+  .slide{transition:none;transform:none;}
+  .btn-glow:hover,
+  .btn-glow-navy:hover,
+  .card-hover:hover,
+  #ai-widget-button:hover,
+  a:hover svg,
+  button:hover svg,
+  a:active svg,
+  button:active svg{transform:none;filter:none;}
+}

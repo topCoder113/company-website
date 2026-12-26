@@ -20,7 +20,7 @@ export default function CaseStudiesGrid() {
             }}
             fallback={
               <div className="flex h-full items-center justify-center bg-gradient-brand">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.4">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.7">
                   <path d="M3 21h18M5 21V7l7-4 7 4v14" />
                 </svg>
               </div>

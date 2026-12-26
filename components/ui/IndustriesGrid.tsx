@@ -5,15 +5,16 @@ type IndustryIconName = (typeof industries)[number]["icon"];
 
 function IndustryIcon({ type }: { type: IndustryIconName }) {
   const paths: Record<IndustryIconName, string> = {
-    hospital:
-      "M3 21h18M5 21V7l7-4 7 4v14M9 9h1M9 13h1M14 9h1M14 13h1M9 21v-4h6v4",
-    pin: "M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z",
-    flask: "M9 2v6.5L4 20a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-5-11.5V2M9 2h6",
-    pulse: "M3 12h4l2-7 4 14 2-7h6",
+    stethoscope:
+      "M6 3v6a4 4 0 0 0 8 0V3M4 3h2m8 0h2M14 13v1a4 4 0 1 0 4-4",
     people:
       "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75",
-    school:
-      "M22 10v6M2 10l10-5 10 5-10 5-10-5Zm0 0v6c3 2 7 3 10 3s7-1 10-3v-6",
+    clinic:
+      "M3 21h18M5 21V7h14v14M9 10h1m4 0h1M9 14h1m4 0h1M10 21v-4h4v4M12 2v3m-2-1h4",
+    hospital:
+      "M3 21h18M5 21V7l7-4 7 4v14M9 9h1M9 13h1M14 9h1M14 13h1M9 21v-4h6v4",
+    video: "M4 7h11v10H4zM15 10l5-3v10l-5-3",
+    code: "M4 5h16v14H4zM4 9h16M9 13l-2 2 2 2M12 17l3-4",
   };
 
   return (
@@ -26,9 +27,9 @@ function IndustryIcon({ type }: { type: IndustryIconName }) {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
+      aria-hidden="true"
     >
       <path d={paths[type]} />
-      {type === "pin" && <circle cx="12" cy="10" r="3" />}
     </svg>
   );
 }

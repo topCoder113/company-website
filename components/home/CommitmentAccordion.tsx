@@ -7,13 +7,13 @@ const commitments = [
     key: "quality",
     title: "Connect doctors and patients",
     detail: "Telehealth works best when digital experiences make it easier for clinicians and patients to connect and coordinate care.",
-    icon: "M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4ZM9 12l2 2 4-4",
+    icon: "M4 7h11v10H4zM15 10l5-3v10l-5-3",
   },
   {
     key: "logistics",
     title: "Support everyday practice",
     detail: "We consider how scheduling, patient management, and administration fit the way healthcare teams work.",
-    icon: "M1 3h15v13H1zM16 8h4l3 3v5h-7V8ZM5.5 18.5a2.5 2.5 0 1 0 0 .01ZM18.5 18.5a2.5 2.5 0 1 0 0 .01",
+    icon: "M6 3h12v18H6zM9 7h6M9 11h6M9 15h6",
   },
   {
     key: "support",
@@ -39,7 +39,7 @@ export default function CommitmentAccordion() {
             aria-expanded={isActive}
             onClick={() => setActive(item.key)}
           >
-            <svg className="mt-1 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="2.2">
+            <svg className="mt-1 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d={item.icon} />
             </svg>
             <span>

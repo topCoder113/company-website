@@ -17,6 +17,13 @@ export default function AnimatedCounter({
   useEffect(() => {
     const element = valueRef.current;
     if (!element) return;
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !("IntersectionObserver" in window)
+    ) {
+      setValue(target);
+      return;
+    }
 
     let frame = 0;
     let startedAt: number | undefined;

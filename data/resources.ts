@@ -8,7 +8,7 @@ export const resourceArticles = [
     author: "Managing Director",
     date: "Jan 15, 2026",
     gradient: "linear-gradient(135deg,var(--navy),var(--mint))",
-    icon: "M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z",
+    icon: "M4 7h11v10H4zM15 10l5-3v10l-5-3",
     image: {
       src: "/images/resource-telehealth.jpg",
       alt: "Doctor conducting a video consultation with a patient",
@@ -46,7 +46,7 @@ export const resourceArticles = [
     author: "Technical Director",
     date: "Jan 10, 2026",
     gradient: "linear-gradient(135deg,#123049,var(--lime-deep))",
-    icon: "M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z",
+    icon: "M4 5h16v14H4zM4 9h16M9 13l-2 2 2 2M12 17l3-4",
     image: {
       src: "/images/resource-healthcare-software.jpg",
       alt: "Doctor reviewing patient management software on a tablet",
@@ -84,7 +84,7 @@ export const resourceArticles = [
     author: "Procurement Lead",
     date: "Jan 4, 2026",
     gradient: "linear-gradient(135deg,var(--navy),#24406b)",
-    icon: "M9 2v6.5L4 20a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-5-11.5V2",
+    icon: "M6 6h12v12H6zM9 9h6v6H9zM4 10h2m-2 4h2m12-4h2m-2 4h2M10 4v2m4-2v2m-4 12v2m4-2v2",
     image: {
       src: "/images/resource-healthcare-ai.jpg",
       alt: "Healthcare AI dashboard displaying a neurological analysis",
@@ -122,7 +122,7 @@ export const resourceArticles = [
     author: "Nebro Company",
     date: "Dec 22, 2025",
     gradient: "linear-gradient(135deg,#0E1A2C,var(--mint))",
-    icon: "M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z",
+    icon: "M7 7h5v5H7zM12 12h5v5h-5zM12 9h2a3 3 0 0 1 3 3v0",
     image: {
       src: "/images/resource-healthcare-it.jpg",
       alt: "Healthcare interoperability diagram linking clinical systems",

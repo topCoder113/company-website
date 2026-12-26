@@ -24,6 +24,13 @@ function AnimatedCounter({
   useEffect(() => {
     const counter = counterRef.current;
     if (!counter) return;
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !("IntersectionObserver" in window)
+    ) {
+      setCount(target);
+      return;
+    }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -100,8 +107,7 @@ const values = [
     <path d="m9 12 2 2 4-4M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z" />
   </>,
   <>
-    <path d="M12 3v18M3 12h18" />
-    <circle cx="12" cy="12" r="9" />
+    <path d="M12 3v18M5 6h14M7 6l-3 7h6L7 6ZM17 6l-3 7h6l-3-7ZM6 21h12" />
   </>,
   <>
     <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
@@ -110,13 +116,12 @@ const values = [
     <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z" />
   </>,
   <>
-    <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5Zm0 0v6c3 2 7 3 10 3s7-1 10-3v-6" />
+    <circle cx="12" cy="12" r="9" />
+    <path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z" />
   </>,
   <>
-    <rect x="1" y="3" width="15" height="13" rx="1" />
-    <path d="M16 8h4l3 3v5h-7V8Z" />
-    <circle cx="5.5" cy="18.5" r="2.5" />
-    <circle cx="18.5" cy="18.5" r="2.5" />
+    <rect x="3" y="7" width="18" height="14" rx="2" />
+    <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 16l1.5 1.5L14 15" />
   </>,
 ];
 
@@ -136,27 +141,25 @@ const advantages = [
     title: "Healthcare industry understanding",
     description:
       "We bring healthcare context to software decisions, including the needs of doctors, patients, clinics, and organizations.",
-    icon: <path d="M12 2v4M12 18v4M4 12H2M6 12H4M20 12h-2M22 12h-2M19.07 4.93l-2.83 2.83M6.34 17.66l-2.83 2.83M17.66 17.66l2.83 2.83M4.93 4.93l2.83 2.83" />,
-    extra: <circle cx="12" cy="12" r="4" />,
+    icon: <path d="M3 21h18M5 21V7h14v14M9 10h1m4 0h1M9 14h1m4 0h1M10 21v-4h4v4M12 2v3m-2-1h4" />,
   },
   {
     title: "Software engineering",
     description:
       "We shape digital products and custom software around each organization’s defined needs and workflows.",
-    icon: <path d="M4 8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2M4 8v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M4 8h16M9 12h6" />,
+    icon: <path d="M8 8 4 12l4 4M16 8l4 4-4 4M14 6l-4 12" />,
   },
   {
     title: "Human-centered technology",
     description:
       "Telehealth and patient-facing tools should make digital interactions clearer and more convenient for the people using them.",
-    icon: <path d="M20 8v6M12 8v6M4 8v6M22 8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8Z" />,
+    icon: <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM5 21v-1a7 7 0 0 1 14 0v1M19 8h3m-1.5-1.5v3" />,
   },
   {
     title: "Long-term partnerships",
     description:
       "Clear communication and shared planning help teams make informed decisions throughout a technology project.",
-    icon: <path d="M12 2v4M12 18v4M4 12H2M6 12H4M20 12h-2M22 12h-2M19.07 4.93l-2.83 2.83M6.34 17.66l-2.83 2.83M17.66 17.66l2.83 2.83M4.93 4.93l2.83 2.83" />,
-    extra: <circle cx="12" cy="12" r="4" />,
+    icon: <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />,
   },
 ];
 
@@ -167,7 +170,7 @@ const capabilities = [
       "Scope virtual consultations, doctor-patient communication, scheduling, patient registration, and follow-up workflows to fit the service model.",
     icon: (
       <>
-        <path d="M4 8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2M4 8v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M4 8h16M9 12h6" />
+        <path d="M4 7h11v10H4zM15 10l5-3v10l-5-3" />
       </>
     ),
   },
@@ -177,8 +180,7 @@ const capabilities = [
       "Plan clinic and patient management tools, digital platforms, practice workflows, and integrations around defined requirements.",
     icon: (
       <>
-        <path d="M4 4h16v16H4V4Z" />
-        <path d="m4 6 8 7 8-7" />
+        <path d="M4 5h16v14H4zM4 9h16M9 13l-2 2 2 2M12 17l3-4" />
       </>
     ),
   },
@@ -186,7 +188,12 @@ const capabilities = [
     title: "Healthcare business tools & AI",
     description:
       "Explore administrative workflow support, document processing, scheduling, and operational insights. AI supports healthcare professionals; it does not replace clinical judgment.",
-    icon: <path d="M20 8v6M12 8v6M4 8v6M22 8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8Z" />,
+    icon: (
+      <>
+        <rect x="6" y="6" width="12" height="12" rx="2" />
+        <path d="M9 9h6v6H9zM4 10h2m-2 4h2m12-4h2m-2 4h2M10 4v2m4-2v2m-4 12v2m4-2v2" />
+      </>
+    ),
   },
 ];
 
@@ -234,8 +241,7 @@ export default function AboutContent() {
           <div className="text-center">
             <div className="w-11 h-11 rounded-xl flex items-center justify-center mx-auto mb-3" style={{ background: "var(--paper)" }}>
               <LineIcon size={20} stroke="var(--lime-deep)">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z" />
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
               </LineIcon>
             </div>
             <p className="font-mono text-2xl sm:text-3xl font-semibold" style={{ color: "var(--navy)" }}>
@@ -246,7 +252,8 @@ export default function AboutContent() {
           <div className="text-center">
             <div className="w-11 h-11 rounded-xl flex items-center justify-center mx-auto mb-3" style={{ background: "var(--paper)" }}>
               <LineIcon size={20} stroke="var(--lime-deep)">
-                <path d="m9 12 2 2 4-4M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z" />
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
               </LineIcon>
             </div>
             <p className="font-mono text-lg sm:text-xl font-semibold" style={{ color: "var(--navy)" }}>NH</p>
@@ -348,7 +355,7 @@ export default function AboutContent() {
             {advantages.map((item, index) => (
               <Reveal key={item.title} className="card-hover rounded-2xl border hairline p-6 bg-white" style={{ transitionDelay: `${index * 0.03}s` }}>
                 <div className="w-11 h-11 rounded-full flex items-center justify-center mb-5" style={{ background: "var(--lime)" }}>
-                  <LineIcon stroke="var(--navy)">{item.icon}{item.extra}</LineIcon>
+                  <LineIcon stroke="var(--navy)">{item.icon}</LineIcon>
                 </div>
                 <h3 className="font-display font-semibold text-base">{item.title}</h3>
                 <p className="text-sm mt-1" style={{ color: "var(--grey)" }}>{item.description}</p>

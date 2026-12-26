@@ -88,7 +88,7 @@ export default async function ResourceArticlePage({
           <section className="py-16 md:py-20" style={{ background: "var(--paper)" }}>
             <div className="max-w-3xl mx-auto px-6 lg:px-10">
               {article.sections.map((section) => (
-                <section key={section.heading} className="mb-10 last:mb-0">
+                <section key={section.heading} className="mb-14">
                   <h2 className="font-display font-semibold text-2xl md:text-3xl tracking-tight">
                     {section.heading}
                   </h2>

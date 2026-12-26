@@ -38,7 +38,7 @@ export default function HomeSpecializations() {
                     }}
                     fallback={
                       <div className="aspect-[4/3] flex items-center justify-center" style={{ background: item.background }}>
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="1.5">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="1.7">
                           <path d={item.icon} />
                         </svg>
                       </div>
@@ -65,7 +65,7 @@ export default function HomeSpecializations() {
                 onClick={() => setActive(item.key)}
               >
                 <span className="switch-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="2">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="1.8">
                     <path d={item.icon} />
                   </svg>
                 </span>

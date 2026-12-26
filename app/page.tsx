@@ -46,7 +46,7 @@ export default function HomePage() {
                     stroke="var(--navy)"
                     strokeWidth="1.8"
                   >
-                    <path d="M3 12h4l2-7 4 14 2-7h6" />
+                    <path d="M3 4h18v12H3zM2 20h20M12 16v3M10 8h4m-2-2v4" />
                   </svg>
                 </span>
                 <h3 className="font-display font-semibold text-2xl md:text-3xl text-white mt-6">

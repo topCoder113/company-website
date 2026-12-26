@@ -11,10 +11,6 @@ export default function HomeHero() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-16 md:pt-20 pb-24 md:pb-28 grid lg:grid-cols-[1fr_1fr] gap-14 lg:gap-16 items-center">
         <Reveal>
           <span className="pill" style={{ color: "var(--lime-deep)" }}>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
             <span>{homeHeroContent.eyebrow}</span>
           </span>
           <AnimatedWords
@@ -60,7 +56,7 @@ export default function HomeHero() {
                 alt: "Healthcare professionals speaking at a clinic reception desk",
                 sizes: "(max-width: 1024px) 42vw, 260px",
               }}
-              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.4"><path d="M6 3v6a4 4 0 0 0 4 4h0a4 4 0 0 0 4-4V3M14 13v3a5 5 0 0 1-10 0v-1M18 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" /></svg></div>}
+              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" /></svg></div>}
             />
             <SiteVisual
               className="stack-item d2 absolute top-[12%] right-0 w-[62%] aspect-[4/3]"
@@ -72,7 +68,7 @@ export default function HomeHero() {
                 fetchPriority: "high",
                 priority: true,
               }}
-              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.3"><path d="M3 12h4l2-7 4 14 2-7h6" /></svg></div>}
+              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.6"><path d="M3 4h18v12H3zM2 20h20M8 16l-1 4m10-4 1 4M6 10h3l2-3 2 6 2-3h3" /></svg></div>}
             />
             <SiteVisual
               className="stack-item d3 absolute bottom-0 left-[18%] w-[52%] aspect-[4/3]"
@@ -82,7 +78,7 @@ export default function HomeHero() {
                 alt: "A doctor speaking with a patient during a clinic consultation",
                 sizes: "(max-width: 1024px) 52vw, 320px",
               }}
-              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.3"><path d="M9 2v6.5L4 20a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-5-11.5V2M9 2h6" /></svg></div>}
+              fallback={<div className="w-full h-full flex items-center justify-center"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" /></svg></div>}
             />
             <div className="hidden sm:flex absolute -bottom-4 right-2 rounded-2xl px-5 py-4 bg-white shadow-xl border hairline items-center gap-3 z-10">
               <span className="w-9 h-9 rounded-full flex items-center justify-center" style={{ background: "var(--lime)" }}>

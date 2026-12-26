@@ -30,7 +30,7 @@ export default function TrustedEquipment() {
               }}
               fallback={
                 <div className="aspect-[16/10] flex items-center justify-center" style={{ background: current.fallback }}>
-                  <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.3">
+                  <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" strokeWidth="1.6">
                     <path d={current.icon} />
                   </svg>
                 </div>
@@ -52,7 +52,7 @@ export default function TrustedEquipment() {
                 onClick={() => setActive(panel.key)}
               >
                 <span className="switch-icon w-11 h-11 rounded-full flex items-center justify-center shrink-0">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="2"><path d={panel.icon} /></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" strokeWidth="1.8"><path d={panel.icon} /></svg>
                 </span>
                 <span>
                   <span className="switch-title font-display font-semibold block" style={{ color: "var(--navy)" }}>{panel.title}</span>
