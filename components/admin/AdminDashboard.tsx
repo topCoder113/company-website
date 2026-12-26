@@ -113,7 +113,6 @@ type CompanySettings = {
   facebook_url: string;
   twitter_url: string;
   linkedin_url: string;
-  whatsapp_number: string;
 };
 type SiteContent = Record<string, unknown> & {
   hero?: HeroContent;
@@ -171,7 +170,6 @@ const emptyCompany: CompanySettings = {
   facebook_url: "",
   twitter_url: "",
   linkedin_url: "",
-  whatsapp_number: "+255 746 448 226",
 };
 const heroPages = [
   ["hero", "Homepage"],
@@ -539,7 +537,6 @@ export default function AdminDashboard() {
         facebook_url: companyRow?.facebook_url ?? "",
         twitter_url: companyRow?.twitter_url ?? "",
         linkedin_url: companyRow?.linkedin_url ?? "",
-        whatsapp_number: companyRow?.whatsapp_number ?? emptyCompany.whatsapp_number,
       });
       if (prefs) {
         setNotification({
@@ -1916,7 +1913,6 @@ function SettingsPanel(props: {
           <Input label="Facebook" type="url" placeholder="https://facebook.com/nebro" value={props.company.facebook_url ?? ""} onChange={(event) => updateCompany("facebook_url", event.target.value)} />
           <Input label="X (Twitter)" type="url" placeholder="https://x.com/nebro" value={props.company.twitter_url ?? ""} onChange={(event) => updateCompany("twitter_url", event.target.value)} />
           <Input label="LinkedIn" type="url" placeholder="https://linkedin.com/company/nebro" value={props.company.linkedin_url ?? ""} onChange={(event) => updateCompany("linkedin_url", event.target.value)} />
-          <Input label="WhatsApp number" value={props.company.whatsapp_number ?? ""} onChange={(event) => updateCompany("whatsapp_number", event.target.value)} />
         </div>
         <PublishButton>Save Links</PublishButton>
       </form>

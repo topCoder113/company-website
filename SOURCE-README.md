@@ -32,7 +32,7 @@ they scroll into view, hover switchers, product filter + hover "Request a
 Quote" overlay, Quote/Appointment tab toggle on Contact, admin view
 switching, publish/unpublish/delete, add-product with photo upload (now
 saved to Supabase Storage), roles table, reports charts (Chart.js, vendored
-locally), working PDF and Excel export, WhatsApp button (real wa.me link),
+locally), working PDF and Excel export, email and telephone contact links,
 AI assistant widget (canned front-end responses only).
 
 **Placeholder — needs real content:**
@@ -89,7 +89,7 @@ looser hand-drawn line art from before.
 
 **Real company data applied**, pulled from your Company Profile PDF:
 - Phone: `+255 746 448 226` (was a placeholder) — updated in every tel:
-  link, WhatsApp link, and displayed number sitewide
+  email and telephone links, and displayed number sitewide
 - Address: `Russell St, Keene, NH 03431`
 - About page: Mission & Vision text, all 8 core values, and a healthcare
   technology story focused on New Hampshire and the United States
@@ -156,7 +156,7 @@ page renders them in your chosen order.
 - `sitemap.xml` — lists all 7 public pages
 - Every public page now has a canonical URL, Open Graph tags (title,
   description, image, url), and Twitter Card tags — these are what
-  make links look good when shared on WhatsApp/Facebook/X/LinkedIn,
+  make links look good when shared across social platforms,
   and help Google understand each page
 
 **One thing to update yourself:** both `robots.txt`, `sitemap.xml`, and
@@ -315,9 +315,6 @@ These need actual server infrastructure, not just files:
 - **Email alerts for new/unanswered inquiries:** a scheduled function
   (Supabase Edge Function or a small Node cron job) + Resend or SendGrid
   for sending. The "remind me after N days" logic lives in that job.
-- **WhatsApp Business API** (for automated replies, not just the wa.me
-  button already in place): requires Meta Business verification — slower
-  to set up than everything else here, budget extra time for it.
 - **Visitor analytics with location:** don't build this custom — use
   Plausible or Google Analytics 4, both handle it properly (and more
   responsibly, with privacy compliance built in) in an afternoon.

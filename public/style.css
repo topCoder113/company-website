@@ -285,17 +285,6 @@ html[data-theme="dark"] .pill{
 }
 .slide-dot.is-active{ background:var(--lime); width:1.5rem; }
 
-/* ---- WhatsApp floating button ---- */
-#whatsapp-button{
-  position:fixed; bottom:1.5rem; right:5.75rem; z-index:90;
-  width:3.5rem; height:3.5rem; border-radius:999px;
-  background:#25D366;
-  box-shadow: 0 12px 28px -8px rgba(37,211,102,0.6);
-  display:flex; align-items:center; justify-content:center;
-  transition: transform .2s ease;
-}
-#whatsapp-button:hover{ transform:scale(1.06); }
-
 /* ---- AI assistant widget ---- */
 #ai-widget-button{
   position:fixed; bottom:1.5rem; right:1.5rem; z-index:90;
