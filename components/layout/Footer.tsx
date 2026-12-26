@@ -58,7 +58,7 @@ export default function Footer() {
               </span>
               <span className="font-mono">info@nebro.co.tz</span>
             </a>
-            <a href="https://maps.google.com/?q=5+Russell+St+Keene+NH+03431+United+States" target="_blank" rel="noopener" className="flex items-center gap-2.5 text-sm text-white/70 hover:text-white transition group">
+            <a href="https://maps.google.com/?q=Russell+St+Keene+NH+03431" target="_blank" rel="noopener" className="flex items-center gap-2.5 text-sm text-white/70 hover:text-white transition group">
               <span className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 bg-white/10 group-hover:bg-[var(--lime)] transition">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
               </span>

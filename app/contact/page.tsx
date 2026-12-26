@@ -113,7 +113,7 @@ export default function ContactPage() {
                 </span>
                 <div>
                   <p className="font-display font-semibold text-sm" style={{ color: "var(--navy)" }}>Address</p>
-                  <p className="text-sm mt-1" style={{ color: "var(--grey)" }}>5 Russell St<br />Keene, NH 03431<br />United States</p>
+                  <p className="text-sm mt-1" style={{ color: "var(--grey)" }}>Russell St<br />Keene, NH 03431</p>
                   <p className="text-xs mt-1" style={{ color: "var(--grey)" }}>Office visits by appointment</p>
                 </div>
               </Reveal>
@@ -153,7 +153,7 @@ export default function ContactPage() {
                       <circle cx="12" cy="10" r="3" />
                     </svg>
                     <p className="font-display font-semibold text-sm mt-3" style={{ color: "var(--navy)" }}>Nebro Company</p>
-                    <p className="text-xs mt-1" style={{ color: "var(--grey)" }}>5 Russell St, Keene, NH 03431<br />United States</p>
+                    <p className="text-xs mt-1" style={{ color: "var(--grey)" }}>Russell St, Keene, NH 03431</p>
                   </div>
                 </div>
                 <p className="text-xs px-5 py-3" style={{ color: "var(--grey)" }}>Contact us to arrange an office visit and discuss your technology project.</p>

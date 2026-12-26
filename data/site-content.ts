@@ -82,7 +82,7 @@ export const footerContent = {
   blurb:
     "New Hampshire-based healthcare IT and software company building telehealth systems and digital tools for healthcare organizations across the United States.",
   phone: "+255 746 448 226",
-  address: "5 Russell St, Keene, NH 03431, United States",
+  address: "Russell St, Keene, NH 03431",
 };
 
 export const industries = [

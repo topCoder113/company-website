@@ -90,7 +90,7 @@ looser hand-drawn line art from before.
 **Real company data applied**, pulled from your Company Profile PDF:
 - Phone: `+255 746 448 226` (was a placeholder) — updated in every tel:
   link, WhatsApp link, and displayed number sitewide
-- Address: `5 Russell St, Keene, NH 03431, United States`
+- Address: `Russell St, Keene, NH 03431`
 - About page: Mission & Vision text, all 8 core values, and a healthcare
   technology story focused on New Hampshire and the United States
 - About page stats: replaced inflated/unsubstantiated numbers (200+
@@ -99,11 +99,12 @@ looser hand-drawn line art from before.
   15 Medical Representatives, and New Hampshire, United States
 
 **To apply the current brand copy to an existing Supabase database**,
-run the new `0005_us_new_hampshire_branding.sql` migration. If you need
+run `0005_us_new_hampshire_branding.sql`, followed by
+`0006_update_office_address.sql` to apply the updated address. If you need
 to update only the footer manually, run this in the SQL Editor:
 ```sql
 update public.site_content
-set value = value || '{"blurb":"New Hampshire-based healthcare IT and software company building telehealth systems and digital tools for healthcare organizations across the United States.","address":"5 Russell St, Keene, NH 03431, United States"}'::jsonb
+set value = value || '{"blurb":"New Hampshire-based healthcare IT and software company building telehealth systems and digital tools for healthcare organizations across the United States.","address":"Russell St, Keene, NH 03431"}'::jsonb
 where key = 'footer';
 ```
 (Or just use Admin → Site Content → Footer form — same result, no SQL needed.)
