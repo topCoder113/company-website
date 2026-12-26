@@ -4,7 +4,7 @@ import { footerContent } from "@/data/site-content";
 
 export default function Footer() {
   return (
-    <footer className="mt-8 border-t hairline" style={{ background: "var(--navy)" }}>
+    <footer className="border-t hairline" style={{ background: "var(--navy)" }}>
       <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16 grid sm:grid-cols-2 md:grid-cols-4 gap-10">
         <div className="sm:col-span-2 md:col-span-1">
           <div className="flex items-center gap-2 mb-4">

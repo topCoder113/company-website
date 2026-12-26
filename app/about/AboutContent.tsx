@@ -405,8 +405,8 @@ export default function AboutContent() {
         </div>
       </section>
 
-      <section className="px-6 lg:px-10 py-24">
-        <Reveal className="max-w-7xl mx-auto rounded-3xl p-12 md:p-16 relative overflow-hidden" style={{ background: "linear-gradient(120deg,var(--navy),#0E1A2C)" }}>
+      <section className="cta-section-spaced px-6 lg:px-10 pb-24">
+        <Reveal className="max-w-7xl mx-auto rounded-3xl p-10 sm:p-12 md:p-16 relative overflow-hidden" style={{ background: "linear-gradient(120deg,var(--navy),#0E1A2C)" }}>
           <div className="relative z-10 max-w-xl">
             <h2 className="font-display font-semibold text-3xl md:text-4xl text-white tracking-tight">Planning a healthcare technology project?</h2>
             <p className="mt-4 text-white/70">

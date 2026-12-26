@@ -14,7 +14,7 @@ export default function HomePage() {
         <HomeSpecializations />
         <TrustedEquipment />
 
-        <section className="py-20 md:py-24" style={{ background: "var(--paper)" }}>
+        <section className="py-20 md:py-24 pb-24" style={{ background: "var(--paper)" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
             <div>
               <p
@@ -34,17 +34,14 @@ export default function HomePage() {
 
             <Reveal className="relative rounded-3xl p-8 sm:p-12 md:p-16 overflow-hidden bg-gradient-brand">
               <div className="relative z-10">
-                <span
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center"
-                  style={{ background: "var(--lime)" }}
-                >
+                <span className="home-cta-icon" aria-hidden="true">
                   <svg
-                    width="26"
-                    height="26"
+                    width="32"
+                    height="32"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="var(--navy)"
-                    strokeWidth="1.8"
+                    strokeWidth="1.7"
                   >
                     <path d="M3 4h18v12H3zM2 20h20M12 16v3M10 8h4m-2-2v4" />
                   </svg>
@@ -60,7 +57,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="px-6 lg:px-10 py-16 md:py-24" style={{ background: "var(--surface)" }}>
+        <section className="px-6 lg:px-10 pt-0 pb-24" style={{ background: "var(--surface)" }}>
           <Reveal className="max-w-7xl mx-auto rounded-3xl p-10 sm:p-12 md:p-16 relative overflow-hidden bg-gradient-brand">
             <div className="relative z-10 max-w-xl">
               <h2 className="font-display font-semibold text-3xl md:text-4xl text-white tracking-tight">

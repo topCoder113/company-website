@@ -5,7 +5,7 @@ import Reveal from "@/components/ui/Reveal";
 export default function ProductCatalog() {
   return (
     <>
-      <section className="py-20" style={{ background: "var(--surface)" }}>
+      <section className="py-20 pb-24" style={{ background: "var(--surface)" }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <Reveal className="max-w-2xl">
             <p className="font-mono text-xs tracking-widest uppercase mb-4" style={{ color: "var(--lime-deep)" }}>— Technology capabilities</p>
@@ -29,8 +29,8 @@ export default function ProductCatalog() {
         </div>
       </section>
 
-      <section className="px-6 lg:px-10 pb-24">
-        <Reveal className="max-w-7xl mx-auto mt-8 rounded-3xl p-12 md:p-16 relative overflow-hidden" style={{ background: "linear-gradient(120deg,var(--navy),#0E1A2C)" }}>
+      <section className="cta-section-spaced px-6 lg:px-10 pb-24">
+        <Reveal className="max-w-7xl mx-auto rounded-3xl p-10 sm:p-12 md:p-16 relative overflow-hidden" style={{ background: "linear-gradient(120deg,var(--navy),#0E1A2C)" }}>
           <div className="relative z-10 max-w-xl">
             <h2 className="font-display font-semibold text-3xl md:text-4xl text-white tracking-tight">Don&apos;t see what you need?</h2>
             <p className="mt-4 text-white/70">Tell us about your healthcare technology goals. We can discuss potential approaches and project scope with your team.</p>

@@ -238,6 +238,11 @@ html[data-theme="dark"] .pill{
   background:linear-gradient(135deg, var(--navy), #24406b);
   box-shadow: 0 8px 20px -8px rgba(29,48,78,0.5);
 }
+.home-cta-icon{
+  width:3.5rem; height:3.5rem; flex:0 0 3.5rem; border-radius:1rem;
+  display:flex; align-items:center; justify-content:center; background:var(--lime);
+}
+.cta-section-spaced{ padding-top:3rem; }
 
 /* ---- Hero slideshow ---- */
 .slideshow{ position:relative; overflow:hidden; }
